@@ -1,5 +1,21 @@
 # @tanstack/ai-mistral
 
+## 1.3.0
+
+### Minor Changes
+
+- [#2695](https://github.com/TanStack/ai/pull/2695) [`008b699`](https://github.com/TanStack/ai/commit/008b6991e8ba3f08536b4ba00df973bf98ccf58a) - `mistral-5-flash`, `mistral-5-nano`, `mistral-5-0-flash`, and `mistral-5-0-nano` now accept `document` input, such as a PDF.
+
+- [#2695](https://github.com/TanStack/ai/pull/2695) [`008b699`](https://github.com/TanStack/ai/commit/008b6991e8ba3f08536b4ba00df973bf98ccf58a) - `chat({ reasoning })` now works on `mistral-5-flash`, `mistral-5-nano`, `mistral-5-0-flash`, and `mistral-5-0-nano`. They take `low`, `high`, and `max`.
+
+### Patch Changes
+
+- [#2604](https://github.com/TanStack/ai/pull/2604) [`81d99b4`](https://github.com/TanStack/ai/commit/81d99b4ef4a25ff2380252158ead7196497a378d) - Fix structured output when a Mistral model reasons. Mistral then sends the answer as a list of thinking and text chunks. The adapter read that list as an empty answer and failed with `Failed to parse structured output as JSON`. It now parses the text chunks.
+
+- Updated dependencies [[`527cf12`](https://github.com/TanStack/ai/commit/527cf128cc953e85c1adfb954dd02035a4372ac0), [`4f2ed1c`](https://github.com/TanStack/ai/commit/4f2ed1c6153db2ca3b3b148662633a05169dc7de), [`0bddbb3`](https://github.com/TanStack/ai/commit/0bddbb3747e24731812c0c0e006d1592abdff65a), [`93dab2d`](https://github.com/TanStack/ai/commit/93dab2d8df36b4f544208c27ef54898d357f784d), [`f8160b5`](https://github.com/TanStack/ai/commit/f8160b5b7c4dd448c6298bdc193fa2df5b3a5563), [`76c4f52`](https://github.com/TanStack/ai/commit/76c4f524a8ebf20cf6833a69098ccfc18753eef7), [`97800bb`](https://github.com/TanStack/ai/commit/97800bb0cb951b8674f4d40279ac68d200be7211), [`b9302a1`](https://github.com/TanStack/ai/commit/b9302a1c2f8b3c06304e5def1a5e87b3964b5d3e), [`56293f8`](https://github.com/TanStack/ai/commit/56293f8563ab8ef54eaaef30c9a196a1fb7b52d2), [`892ab57`](https://github.com/TanStack/ai/commit/892ab57f87120ac5ebbcb281abe8d772c0297f7c), [`6d1d821`](https://github.com/TanStack/ai/commit/6d1d821701cd4aa0321490f0aae987c5f19661a4)]:
+  - @tanstack/ai@1.17.0
+  - @tanstack/ai-utils@1.2.1
+
 ## 1.2.4
 
 ### Patch Changes

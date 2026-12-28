@@ -1,5 +1,19 @@
 # @tanstack/ai-vercel-compat
 
+## 0.2.0
+
+### Minor Changes
+
+- [#2514](https://github.com/TanStack/ai/pull/2514) [`f8160b5`](https://github.com/TanStack/ai/commit/f8160b5b7c4dd448c6298bdc193fa2df5b3a5563) - `fromUIMessageStream` no longer turns AI SDK `start-step` / `finish-step` parts into `STEP_STARTED` / `STEP_FINISHED` events. One AI SDK message spans all its steps, and `StreamProcessor` starts a new message after `STEP_FINISHED`.
+
+### Patch Changes
+
+- [#2647](https://github.com/TanStack/ai/pull/2647) [`97800bb`](https://github.com/TanStack/ai/commit/97800bb0cb951b8674f4d40279ac68d200be7211) - Require `fast-json-patch` 3.2.0 or newer. Versions before 3.1.3 are affected by [GHSA-72xp-j247-m856](https://github.com/Starcounter-Jack/JSON-Patch/security/advisories/GHSA-72xp-j247-m856).
+
+- Updated dependencies [[`527cf12`](https://github.com/TanStack/ai/commit/527cf128cc953e85c1adfb954dd02035a4372ac0), [`fae68f7`](https://github.com/TanStack/ai/commit/fae68f7b5cb85eb400606f87301a802d4642efc6), [`7802a97`](https://github.com/TanStack/ai/commit/7802a97e34381209c32d4eb8fc021893c9db3a5f), [`539a292`](https://github.com/TanStack/ai/commit/539a292cd452f8329c1179f45e7990abfecbfd3a), [`4f2ed1c`](https://github.com/TanStack/ai/commit/4f2ed1c6153db2ca3b3b148662633a05169dc7de), [`0bddbb3`](https://github.com/TanStack/ai/commit/0bddbb3747e24731812c0c0e006d1592abdff65a), [`f8160b5`](https://github.com/TanStack/ai/commit/f8160b5b7c4dd448c6298bdc193fa2df5b3a5563), [`76c4f52`](https://github.com/TanStack/ai/commit/76c4f524a8ebf20cf6833a69098ccfc18753eef7), [`97800bb`](https://github.com/TanStack/ai/commit/97800bb0cb951b8674f4d40279ac68d200be7211), [`b9302a1`](https://github.com/TanStack/ai/commit/b9302a1c2f8b3c06304e5def1a5e87b3964b5d3e), [`56293f8`](https://github.com/TanStack/ai/commit/56293f8563ab8ef54eaaef30c9a196a1fb7b52d2), [`a285a33`](https://github.com/TanStack/ai/commit/a285a33a57c34294a6e0ff40f4abd86a4db654c8), [`892ab57`](https://github.com/TanStack/ai/commit/892ab57f87120ac5ebbcb281abe8d772c0297f7c), [`6d1d821`](https://github.com/TanStack/ai/commit/6d1d821701cd4aa0321490f0aae987c5f19661a4)]:
+  - @tanstack/ai@1.17.0
+  - @tanstack/ai-client@1.7.0
+
 ## 0.1.1
 
 ### Patch Changes

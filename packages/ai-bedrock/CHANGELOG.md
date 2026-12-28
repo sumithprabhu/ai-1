@@ -1,5 +1,21 @@
 # @tanstack/ai-bedrock
 
+## 1.5.2
+
+### Patch Changes
+
+- [#2665](https://github.com/TanStack/ai/pull/2665) [`85b208f`](https://github.com/TanStack/ai/commit/85b208fc7cc32d27f14d5d8ae392ac3bbf692f44) - Skip empty text parts in Bedrock Converse messages. Before, a message such as an image with no caption sent a blank text block, which Bedrock rejects with a `ValidationException`.
+
+- [#2658](https://github.com/TanStack/ai/pull/2658) [`9ba94d7`](https://github.com/TanStack/ai/commit/9ba94d76df783a093cb0ab01b0b6ea18b17aa9d3) - Fix Bedrock Converse requests that failed with newer AWS SDK versions when a tool schema or a tool input has a key named `__proto__`. The newer SDK sends the request body as bytes, and the adapter accepted only a string.
+
+- [#2558](https://github.com/TanStack/ai/pull/2558) [`5bfe373`](https://github.com/TanStack/ai/commit/5bfe373add9f07e7009a6d56e87cad276742cfbc) - Support self-contained Node and Bun server bundles for `@tanstack/ai-bedrock` via the opt-in `tanstack-bedrock-bundle-sdk` package condition (nested under `node`), while preserving browser-safe default imports and optional AWS SDK peer dependencies.
+
+- [#2559](https://github.com/TanStack/ai/pull/2559) [`dd3d00d`](https://github.com/TanStack/ai/commit/dd3d00de9adc3f032874c48d94f5a91e9eb622dc) - Report `model_context_window_exceeded` in Bedrock Converse `structuredOutput` / `structuredOutputStream` and Anthropic `structuredOutput` as a `context_overflow` error instead of returning truncated output or reporting a clean `RUN_FINISHED`.
+
+- Updated dependencies [[`527cf12`](https://github.com/TanStack/ai/commit/527cf128cc953e85c1adfb954dd02035a4372ac0), [`4f2ed1c`](https://github.com/TanStack/ai/commit/4f2ed1c6153db2ca3b3b148662633a05169dc7de), [`0bddbb3`](https://github.com/TanStack/ai/commit/0bddbb3747e24731812c0c0e006d1592abdff65a), [`ef271c9`](https://github.com/TanStack/ai/commit/ef271c9ed4a8deea5f8654b71b50dcba0c005c8c), [`f8160b5`](https://github.com/TanStack/ai/commit/f8160b5b7c4dd448c6298bdc193fa2df5b3a5563), [`76c4f52`](https://github.com/TanStack/ai/commit/76c4f524a8ebf20cf6833a69098ccfc18753eef7), [`97800bb`](https://github.com/TanStack/ai/commit/97800bb0cb951b8674f4d40279ac68d200be7211), [`b9302a1`](https://github.com/TanStack/ai/commit/b9302a1c2f8b3c06304e5def1a5e87b3964b5d3e), [`a939c32`](https://github.com/TanStack/ai/commit/a939c32bd4b587d67fabba7722038c40240c026e), [`e4085ab`](https://github.com/TanStack/ai/commit/e4085ab5db85e55ba8397d9000ef2cc480e07e23), [`e4085ab`](https://github.com/TanStack/ai/commit/e4085ab5db85e55ba8397d9000ef2cc480e07e23), [`d812491`](https://github.com/TanStack/ai/commit/d81249191bdc808da2d54b7d087dd530816fc50a), [`56293f8`](https://github.com/TanStack/ai/commit/56293f8563ab8ef54eaaef30c9a196a1fb7b52d2), [`892ab57`](https://github.com/TanStack/ai/commit/892ab57f87120ac5ebbcb281abe8d772c0297f7c), [`6d1d821`](https://github.com/TanStack/ai/commit/6d1d821701cd4aa0321490f0aae987c5f19661a4)]:
+  - @tanstack/ai@1.17.0
+  - @tanstack/openai-base@1.5.1
+
 ## 1.5.1
 
 ### Patch Changes

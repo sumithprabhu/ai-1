@@ -1,5 +1,11 @@
 # @tanstack/ai-utils
 
+## 1.2.1
+
+### Patch Changes
+
+- [#2643](https://github.com/TanStack/ai/pull/2643) [`93dab2d`](https://github.com/TanStack/ai/commit/93dab2d8df36b4f544208c27ef54898d357f784d) - Stop `parseSSE` from flushing partial buffered events when aborted during a pending `reader.read()`, and clear the split-CRLF lookahead flag after consuming a standalone `\n` chunk.
+
 ## 1.2.0
 
 ### Minor Changes
